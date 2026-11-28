@@ -57,6 +57,8 @@
 8. 用 [templates/](templates/) 里的提示词启动"项目总览"和各个 agent。
 9. 之后每天只做 [docs/06_用户的一天.md](docs/06_用户的一天.md) 里那几件事。
 
+**外部评审**：[skills/research-auditor](skills/research-auditor/SKILL.md) 装到另一家模型上（例如 Gemini），由它当双签里的"外部独立评审"。它只审，不写代码、不跑实验、不写论文。
+
 **想让 Claude 直接帮你搭？** 把 [SKILL.md](SKILL.md) 交给 Claude（或装成 skill），说"按这个工作流给我的新项目搭一套"，它会先问你项目情况，再生成目录、模板和定时任务。
 
 ## 目录
@@ -99,6 +101,7 @@
 | [交互式 agent 提示词](templates/prompts/interactive_agent.md) | 需要你在场的工作（如真机实验） |
 | [远端执行端规则](templates/prompts/remote_executor_CLAUDE.md) | 跑在超算 / 服务器上的 Claude Code |
 | [投稿审核提示词](templates/prompts/venue_review.md) | 交给评审 agent：选会议、按该会议标准评审、复查选题准入；含会议事实快照 |
+| [**外部独立评审 skill**](skills/research-auditor/SKILL.md) | 交给**另一家模型**（不是本项目的任何 agent）当外部评审和防跑偏监督：冻结把关、定期巡检、预注册与《主框架变更说明》双签、统一 6 维 RSS 评分与投稿匹配；评分表和偷懒红旗在 [references/](skills/research-auditor/references/rubric_and_red_flags.md) |
 | [选题准入记录](templates/repo/idea_admission.md) | 立项前填：属于哪一类、问题的文献证据、查新 |
 | [仓库文件模板](templates/repo/) | 决策、任务单、STATE、消息、指示、需要你处理、自动运行规则 |
 | [桌面待办模板](templates/desktop_todo.md) | 放在你本机桌面、每天看的待办 |
