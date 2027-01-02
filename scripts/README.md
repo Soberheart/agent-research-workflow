@@ -57,7 +57,6 @@ crontab -e
 ## 注意
 
 - 同一时间只让一台机器自动同步。换电脑或双系统切换前，先在当前机器手动同步一次。
-- 看板仓库的本机克隆也要同步：Linux / macOS 用 `REPO=<看板仓库路径>` 再加一行 cron；Windows 把 `sync_auto.ps1` 和 `register_auto_sync.ps1` 复制到看板仓库的 `scripts\` 里，在那边运行一次登记。所有项目共用这一份，不要重复登记。
 - 一台电脑上有几个项目时，每个项目一个仓库、一个计划任务、一个日志目录（脚本按仓库文件夹名自动区分）。暂停开关只管它所在的那个项目。
 - 远端地址用 HTTPS 时，凭据交给系统的 Git 凭据管理器（Windows 的 Git Credential Manager、`gh auth setup-git` 等），**不要**把 token 写进远端 URL 或脚本。
 - 脚本是通用简化版，按你的仓库情况改（比如只同步某些目录）。

@@ -61,7 +61,7 @@ description: 为一个新的机器人研究项目先冻结研究框架（研究�
 - `docs/overview/README.md`（项目简介、规则、红线、agent 配置表、"当前有效指令"表）
 - `docs/overview/auto_runs.md`（任务编号表留空）
 - `docs/overview/decisions/`、`docs/overview/task_cards/`
-- `reports/需要你处理.md`、`reports/README.md`
+- `reports/需要你处理.md`、`reports/进度.md`（模板 `templates/repo/progress.md`）、`reports/README.md`
 - 每个 agent：`reports/<agent>/STATE.md`、`reports/<agent>/messages/`
 - `.gitignore`：凭据、大数据；实验必需的 PDF / 图片加例外
 
@@ -89,8 +89,8 @@ description: 为一个新的机器人研究项目先冻结研究框架（研究�
 
 ## 第 7 步：交给用户
 
-- 在看板仓库里生成这个项目的页面和待办（`templates/board_todo.md`；看板仓库有自己的更新约定时照它的来），把"对执行端的固定一句话"放进"习惯"一节。
-- 用三五句话告诉用户：以后只看看板里的待办（给出链接）；对总览说的几句固定话（`docs/06_用户的一天.md`）；收到"连不上电脑 / 接不上仓库"的通知时截图给总览。
+- 待办只放项目仓库的 `reports/需要你处理.md`，把"对执行端的固定一句话"放进它的"习惯"一节。在看板仓库里建这个项目的页面（`templates/board_page.md`，只放进度和待办的链接；看板仓库有自己的更新约定时照它的来），并在"收集规则"的表里加一行。还没有收集进度的定时任务时，用 `templates/prompts/collect_progress.md` 建一个，所有项目共用。
+- 用三五句话告诉用户：待办只看项目仓库的 `reports/需要你处理.md`（给出链接），整体进度看看板；对总览说的几句固定话（`docs/06_用户的一天.md`）；收到"连不上电脑 / 接不上仓库"的通知时截图给总览。
 
 ## 写论文稿和大算力任务（用到时）
 
